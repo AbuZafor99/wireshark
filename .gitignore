@@ -190,7 +190,6 @@ packaging/rpm/SPECS
 # Misc #
 ########
 .vagrant
-.vscode
 .idea
 *.sw?
 *~
@@ -233,3 +232,5 @@ PROMPT.md
 *.conversation
 *.chat
 *.trace
+config.bat
+node_modules
